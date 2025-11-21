@@ -13,7 +13,7 @@ body {
 }
 /* LEFT SIDE */
 .left-side {
-    background-image:url(../icon/download.jpg);
+    background-image:url(../icon/bg.jpg);
     background-size: cover;
     background-repeat: repeat;
     color: white;
@@ -104,7 +104,7 @@ body {
     text-align: -webkit-right;
 }
 .name-profile {
-    width: 700px;
+    width: 630px;
     background-color:  #8B4513;
     text-align: left;
     font-size: 60px;
@@ -114,7 +114,7 @@ body {
     align-items: center;
 }
 .name-profile-text {
-    margin-left: 30PX;
+    margin-left: 45PX;
     flex-grow: 0;
     color: WHITE;
 }
@@ -361,3 +361,30 @@ body {
     box-shadow: 0 5px 20px rgba(11, 166, 223, 0.6);
     transform: translateX(-5px);
 }
+.floating-element-kiri {
+    /* --- PENTING: Pengaturan Posisi Tetap --- */
+    position: fixed;   
+    bottom: 1px;       
+    left: 30px;         
+    z-index: 999; 
+    
+    /* --- Styling Agar Kecil dan Tidak Mengganggu --- */
+    background-color: hotpink; 
+    padding: 10px 15px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); 
+    transition: background-color 0.3s; 
+}
+
+.floating-element-kiri a {
+    color: white;
+    text-decoration: none; 
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+}
+
+.floating-element-kiri:hover {
+    background-color: hotpink;
+}
+    
